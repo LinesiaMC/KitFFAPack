@@ -1,0 +1,18 @@
+{
+   "format_version" : 1,
+   "header" : {
+      "description" : "Textures & Assets pour le KitFFA Linesia x Lyno",
+      "name" : "§r§l§5» §r§dLinesia x Lyno KitFFA §l§5«",
+      "platform_locked" : false,
+      "uuid" : "a8737a25-d4fc-46b8-aa4e-b5255f9f84c4",
+      "version" : [ 1, 2, 0 ]
+   },
+   "modules" : [
+      {
+         "description" : "Textures & Assets pour le KitFFA Linesia x Lyno",
+         "type" : "resources",
+         "uuid" : "00269755-0fde-48bf-a744-8efdd49c65ca",
+         "version" : [ 1, 0, 0 ]
+      }
+   ]
+}
